@@ -159,6 +159,15 @@ footer{font-size:9px;color:#60758e;letter-spacing:1.4px;margin-top:18px}
 <div class="device"><div><strong>Familiari autorizzati</strong><small id="userCount">—</small></div></div>
 <div id="familyUsers" class="muted">Caricamento…</div><div id="familyAdminStatus" class="muted" role="status" style="margin-top:12px;white-space:pre-wrap"></div>
 </div>
+<div class="card" id="androidAutoAdmin">
+<h2>Android Auto</h2>
+<p class="muted">Abbina un dispositivo una sola volta. Il codice è monouso e scade dopo 10 minuti; l'autorizzazione dura 365 giorni.</p>
+<button id="androidAutoCodeBtn" type="button">GENERA CODICE DI ATTIVAZIONE</button>
+<div id="androidAutoCode" class="hidden" style="margin-top:14px;padding:16px;border:1px solid rgba(56,189,248,.3);border-radius:14px;background:rgba(5,15,27,.7);font-size:22px;font-weight:800;letter-spacing:2px;text-align:center;user-select:all"></div>
+<div class="device"><div><strong>Dispositivi abbinati</strong><small>Puoi revocare l'accesso in qualsiasi momento.</small></div><button id="androidAutoRefreshBtn" type="button">AGGIORNA</button></div>
+<div id="androidAutoDevices" class="muted">Caricamento…</div>
+<div id="androidAutoStatus" class="muted" role="status" style="margin-top:12px;white-space:pre-wrap"></div>
+</div>
 <div class="card account-card">
 <div class="account-heading"><div><h2>Il mio account</h2><p class="muted">Sessione MASTER attiva</p></div><span class="pill ok">MASTER</span></div>
 <button id="logoutBtn" class="secondary account-logout" type="button">DISCONNETTI · REVOCA SESSIONE</button>
@@ -246,5 +255,6 @@ catch(error){try{await clearToken()}catch{}showLogin("Sessione non valida o scad
 </script>
 <script src="./family-preview.js"></script>
 <script src="./preview-devices.js"></script>
+<script src="./android-auto-preview/admin.js"></script>
 </body>
 </html>
